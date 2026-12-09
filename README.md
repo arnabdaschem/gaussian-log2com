@@ -1,5 +1,7 @@
 # log2com: write a new Gaussian command file from the last geometry in a predecessor .log file
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025174.svg)](https://doi.org/10.5281/zenodo.25025174)
+
 Your Gaussian optimization ran out of time, or finished and you now want a
 frequency or higher-level job from the final structure. **log2com** copies the
 last geometry from the `.log` file into a new `.com` input file, using your
@@ -116,7 +118,23 @@ H       0.00000000    -0.75720000    -0.46920000
 If log2com helps your research, please consider citing it. Thank you! Click **"Cite this repository"**
 on the right side of the GitHub page for a ready-made reference, or use:
 
-> Das, A. *log2com: write a new Gaussian command file from the last geometry in a predecessor .log file* (version 1.0.0). https://github.com/arnabdaschem/gaussian-log2com
+> Das, A. (2026). *log2com: write a new Gaussian command file from the last geometry in a predecessor .log file* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25025174
+
+BibTeX:
+
+```bibtex
+@software{das_log2com,
+  author    = {Das, Arnab},
+  title     = {{log2com: write a new Gaussian command file from the last geometry in a predecessor .log file}},
+  year      = {2026},
+  version   = {1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25025174},
+  url       = {https://doi.org/10.5281/zenodo.25025174}
+}
+```
+
+This DOI always points to the newest version of log2com.
 
 ## Related tools
 
