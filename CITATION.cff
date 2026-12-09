@@ -12,6 +12,8 @@ authors:
     orcid: "https://orcid.org/0000-0002-8722-9056"
     affiliation: "Department of Chemistry, University of Massachusetts Amherst"
 version: 1.0.0
+doi: 10.5281/zenodo.25025174
+date-released: 2026-12-09
 license: MIT
 repository-code: "https://github.com/arnabdaschem/gaussian-log2com"
 url: "https://arnabdas.net"
