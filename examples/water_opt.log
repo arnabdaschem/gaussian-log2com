@@ -1,0 +1,23 @@
+ Shortened example for log2com: only the geometry blocks of a water
+ optimization are kept here (a real Gaussian .log contains much more).
+ log2com reads the LAST "Input orientation:" block.
+
+                          Input orientation:
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1          8           0        0.000000    0.000000    0.100000
+      2          1           0        0.000000    0.800000   -0.500000
+      3          1           0        0.000000   -0.800000   -0.500000
+ ---------------------------------------------------------------------
+
+                          Input orientation:
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1          8           0        0.000000    0.000000    0.117300
+      2          1           0        0.000000    0.757200   -0.469200
+      3          1           0        0.000000   -0.757200   -0.469200
+ ---------------------------------------------------------------------

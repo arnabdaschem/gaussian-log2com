@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+type: software
+title: "log2com: write a new Gaussian command file from the last geometry in a predecessor .log file"
+abstract: >-
+  Python and Perl scripts that copy the last geometry from a Gaussian
+  output (.log) file into a new Gaussian input (.com) file, using the
+  previous input as a template and removing geom=check from the route.
+authors:
+  - family-names: Das
+    given-names: Arnab
+    orcid: "https://orcid.org/0000-0002-8722-9056"
+    affiliation: "Department of Chemistry, University of Massachusetts Amherst"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/arnabdaschem/gaussian-log2com"
+url: "https://arnabdas.net"
+keywords:
+  - Gaussian
+  - Gaussian 09
+  - Gaussian 16
+  - computational chemistry
+  - DFT
+  - geometry optimization
+  - restart
+  - input file
+  - Python
+  - Perl
